@@ -1,0 +1,18 @@
+.student-card .avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.student-card .card-title,
+.student-card .email {
+  overflow-wrap: anywhere;
+}
